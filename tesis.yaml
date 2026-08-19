@@ -30,3 +30,19 @@
     - "Legado"
   url: "https://sibudp.udp.cl/ipac20/ipac.jsp?profile=exter&source=~!biblioteca&view=subscriptionsummary&uri=full=3100001~!177376~!1&menu=search&aspect=power"
   pdf: "tesis/2025-sofia-sandoval-labbe-memorias-vivas.pdf"
+
+- titulo: "Typográfica propagandística"
+  autor-nombres: "Mateo"
+  autor-apellidos: "Arce Moore"
+  profesores-guia:
+    - "Cristián González Sáiz"
+    - "Valentina Pizarro del Río"
+  anho: 2025
+  institucion: "Universidad Diego Portales"
+  grado: "Diseño (con mención en diseño gráfico)"
+  temas:
+    - "Tipografía y aspectos políticos"
+    - "Propaganda política"
+    - "Arte urbano en Chile"
+  url: "https://sibudp.udp.cl/ipac20/ipac.jsp?profile=exter&source=~!biblioteca&view=subscriptionsummary&uri=full=3100016~!177594~!0&menu=search&aspect=power"
+  pdf: "tesis/2025-mateo-arce-moore-typografica-propagandistica.pdf"
